@@ -1,4 +1,5 @@
 목차
 ==============
-01. Setting
-02. django
+01. Setting     
+02. django 설치     
+03. django 기초
