@@ -5,3 +5,4 @@
 03. django 기초
 04. templates
 05. Model
+06. Template
