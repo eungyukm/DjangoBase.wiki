@@ -7,3 +7,4 @@
 05. Model
 06. Template
 07. Cycle
+08. MySQL 설치
