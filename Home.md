@@ -8,3 +8,4 @@
 06. Template
 07. Cycle
 08. MySQL 설치
+09. 미니 프로젝트 설명
